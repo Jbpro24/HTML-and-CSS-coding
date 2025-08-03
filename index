@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Backstage Talks | Frontend Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Frontend Practice</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h2>Backstage Talks</h2>
+      <p class="subtitle">Magazine archive</p>
+      <div class="links">
+        <a href="#">🔗 View Live</a>
+        <a href="#">📷 Free Photo Assets</a>
+        <a href="#">🌐 Open Source Icons</a>
+      </div>
+    </section>
+
+    <section class="grid-section">
+
+      <div class="card">
+        <h3>Recreate this to learn:</h3>
+        <ul>
+          <li>Scroll transitions</li>
+          <li>Color blocks</li>
+          <li>Fixed content</li>
+          <li>Minimal layout</li>
+          <li>And more!</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Color Palette:</h3>
+        <ul class="color-palette">
+          <li><span class="color" style="background:#00c1b5;"></span> #00c1b5</li>
+          <li><span class="color" style="background:#ff651a;"></span> #ff651a</li>
+          <li><span class="color" style="background:#ffbe00;"></span> #ffbe00</li>
+          <li><span class="color" style="background:#1d3fbb;"></span> #1d3fbb</li>
+          <li><span class="color" style="background:#e30512;"></span> #e30512</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Resources:</h3>
+        <ul>
+          <li><a href="#">Create a menu link</a></li>
+          <li><a href="#">Fixed Positioning</a></li>
+          <li><a href="#">Practical CSS Scroll Snapping</a></li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section class="challenges">
+      <div class="challenge black">
+        <h3>Up for a challenge?</h3>
+        <p>Create the full-page scroll background transitions & anchor links.</p>
+      </div>
+      <div class="challenge">
+        <h3>Too easy?</h3>
+        <p>Make it mobile responsive.</p>
+      </div>
+      <div class="challenge">
+        <h3>Too hard?</h3>
+        <p>That’s ok. <a href="#">View other projects</a></p>
+      </div>
+    </section>
+
+    <section class="reference">
+      <h2>Reference image</h2>
+      <img src="./image/C1-Backstage-Talks.png" alt="Backstage Talks Screenshot">
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Frontend Practice</p>
+      <nav>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
